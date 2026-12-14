@@ -11296,17 +11296,18 @@
   },
   {
     "id": 720,
-    "title": "McFarland, USA Official",
+    "title": "McFarland, USA",
     "platform": "Disney",
     "rating": 5,
     "seasons_watched": null,
     "status": "watched",
     "watched": true,
-    "tmdb_id": null,
-    "poster": null,
-    "overview": null,
-    "matched_title": null,
-    "year": null
+    "tmdb_id": 228203,
+    "poster": "https://image.tmdb.org/t/p/w500/yyhniD8A7Mv6SOn8oo1Ba2K0mKc.jpg",
+    "overview": "A track coach in a small California town transforms a team of athletes into championship contenders.",
+    "matched_title": "McFarland, USA",
+    "year": "2015",
+    "tmdb_type": "movie"
   },
   {
     "id": 721,
