@@ -12398,5 +12398,20 @@
     "matched_title": "The Leftovers",
     "tmdb_id": 54344,
     "tmdb_type": "tv"
+  },
+  {
+    "id": 796,
+    "title": "Steve",
+    "platform": "Netflix",
+    "rating": 4.5,
+    "seasons_watched": null,
+    "status": "watched",
+    "watched": true,
+    "poster": "https://image.tmdb.org/t/p/w500/wmLoMyofbseLfxiGgk1Iz5H97c3.jpg",
+    "overview": "Over one intense day, the devoted head teacher of a last-chance reform school strives to keep his students in line while facing pressures of his own.",
+    "year": "2025",
+    "matched_title": "Steve",
+    "tmdb_id": 1242404,
+    "tmdb_type": "movie"
   }
 ]
