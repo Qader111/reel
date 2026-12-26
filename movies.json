@@ -12417,8 +12417,8 @@
   {
     "id": 797,
     "title": "Gladiator",
-    "platform": "4.5",
-    "rating": null,
+    "platform": "Netflix",
+    "rating": 4.5,
     "seasons_watched": null,
     "status": "watched",
     "watched": true,
@@ -12432,8 +12432,8 @@
   {
     "id": 798,
     "title": "Gladiator 2",
-    "platform": "6",
-    "rating": null,
+    "platform": "Netflix",
+    "rating": 5,
     "seasons_watched": null,
     "status": "watched",
     "watched": true,
